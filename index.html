@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nahuel Lamorte — Full Stack Web Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+          rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrapper" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Sticky Navbar -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#top" class="brand-link">
+                <span data-design-text-token="title-lg" class="brand-text">Nahuel<span class="brand-accent">.dev</span></span>
+            </a>
+
+            <nav aria-label="Primary navigation" class="nav-links">
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#stack" class="nav-link">Stack</a>
+            </nav>
+
+            <a href="#contact" data-component-id="button-primary" data-component-type="button"
+               data-component-variant="primary" class="btn btn-primary btn-nav">
+                <span data-design-text-token="label-lg">Contact Me</span>
+            </a>
+        </div>
+    </header>
+
+    <main id="top" class="main-content">
+
+        <!-- 2. Hero Section -->
+        <section class="hero">
+            <!-- Status Badge -->
+            <div class="status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="status-text">Available for freelance projects</span>
+            </div>
+
+            <!-- H1 -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display"
+                data-design-text-token="display-lg" class="hero-title">
+                Full Stack Web Developer building scalable apps &amp; APIs
+            </h1>
+
+            <!-- Subtitle -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body"
+               data-design-text-token="body-lg" class="hero-subtitle">
+                I partner with startups and engineering teams to architect, ship, and modernize production web
+                applications using <span class="hero-highlight">Java</span>, <span
+                    class="hero-highlight">Spring Boot</span>, <span class="hero-highlight">React</span>, and <span
+                    class="hero-highlight">PostgreSQL</span>.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="hero-actions">
+                <a href="#projects" data-component-id="button-primary" data-component-type="button"
+                   data-component-variant="primary" class="btn btn-primary btn-lg">
+                    <span data-design-text-token="label-lg">View Projects</span>
+                    <span class="material-symbols-outlined icon-sm" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <a href="#contact" data-component-id="button-secondary" data-component-type="button"
+                   data-component-variant="secondary" class="btn btn-secondary btn-lg">
+                    <span data-design-text-token="label-lg">Hire me on Malt</span>
+                    <span class="material-symbols-outlined icon-sm" aria-hidden="true">arrow_outward</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- 3. Featured Projects (3-column grid) -->
+        <section id="projects" class="section">
+            <div class="section-header">
+                <span data-design-text-token="mono-sm" class="section-eyebrow">Selected Work</span>
+                <h2 data-design-text-token="headline-lg" class="section-title">
+                    Featured Projects
+                </h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: RUB System Modernization -->
+                <article class="project-card">
+                    <div>
+                        <div class="project-media">
+                            <img src="./assets/rub-interface.webp" class="project-image">
+                        </div>
+                        <div class="project-body">
+                            <h3 data-design-text-token="title-lg" class="card-title">
+                                RUB System Modernization
+                            </h3>
+                            <p data-design-text-token="body-md" class="card-description">
+                                Re-engineered a legacy enterprise registry into a modular web platform with role-based
+                                access and fast SQL reporting.
+                            </p>
+                            <div class="project-tags">
+                                <span data-design-text-token="mono-sm" class="tag-accent">NestJS</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">React</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">TypeScript</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    </footer>
+                </article>
+
+                <!-- Project 2: Architect Finance – Digital Banking -->
+                <article class="project-card">
+                    <div>
+                        <div class="project-media">
+                            <img src="./assets/architect-finance-interface.webp"
+                                 alt="Architect Finance digital banking interface preview" class="project-image">
+                        </div>
+                        <div class="project-body">
+                            <h3 data-design-text-token="title-lg" class="card-title">
+                                Architect Finance – Digital Banking
+                            </h3>
+                            <p data-design-text-token="body-md" class="card-description">
+                                Built a high-contrast digital banking client with instant balance updates, card
+                                controls, and strict type-safe state flows.
+                            </p>
+                            <div class="project-tags">
+                                <span data-design-text-token="mono-sm" class="tag-accent">React 19</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">TypeScript</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">Java</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">Spring boot</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">SQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <footer class="project-footer">
+                        <a href="https://github.com/nahulamorte/Architect-Finance" target="_blank" class="project-link project-link-muted">
+                            <span class="material-symbols-outlined icon-sm" aria-hidden="true">code</span>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="#contact" class="project-link project-link-primary">
+                            <span>Live Demo</span>
+                            <span class="material-symbols-outlined icon-sm" aria-hidden="true">arrow_outward</span>
+                        </a>
+                    </footer>
+                </article>
+
+                <!-- Project 3: Scooter Rental Microservices -->
+                <article class="project-card">
+                    <div>
+                        <div class="project-media">
+                            <img src="./assets/scooter-rental.webp"
+                                 alt="Scooter Rental Microservices architecture preview" class="project-image">
+                        </div>
+                        <div class="project-body">
+                            <h3 data-design-text-token="title-lg" class="card-title">
+                                Scooter Rental Microservices
+                            </h3>
+                            <p data-design-text-token="body-md" class="card-description">
+                                Distributed backend handling fleet telemetry, trip billing, and geo-fencing across
+                                containerized Spring Boot services.
+                            </p>
+                            <div class="project-tags">
+                                <span data-design-text-token="mono-sm" class="tag-accent">Java</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">Spring Boot</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">Docker</span>
+                                <span data-design-text-token="mono-sm" class="tag-accent">SQL/NoSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <footer class="project-footer">
+                        <a href="https://github.com/nahulamorte/scooter-rental-serivce" target="_blank" class="project-link project-link-muted">
+                            <span class="material-symbols-outlined icon-sm" aria-hidden="true">code</span>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="#contact" class="project-link project-link-primary">
+                            <span>Live Demo</span>
+                            <span class="material-symbols-outlined icon-sm" aria-hidden="true">arrow_outward</span>
+                        </a>
+                    </footer>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 4. Services Section (3-column grid) -->
+        <section id="services" class="section section-bordered">
+            <div class="section-header">
+                <span data-design-text-token="mono-sm" class="section-eyebrow">What I Do</span>
+                <h2 data-design-text-token="headline-lg" class="section-title">
+                    Engineering Services
+                </h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span class="material-symbols-outlined icon-md" aria-hidden="true">web</span>
+                    </div>
+                    <h3 data-design-text-token="title-lg" class="card-title">
+                        Full Stack Web Development
+                    </h3>
+                    <p data-design-text-token="body-md" class="card-description">
+                        End-to-end delivery of responsive React &amp; TypeScript applications backed by clean,
+                        maintainable server architectures.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span class="material-symbols-outlined icon-md" aria-hidden="true">api</span>
+                    </div>
+                    <h3 data-design-text-token="title-lg" class="card-title">
+                        Backend &amp; REST APIs
+                    </h3>
+                    <p data-design-text-token="body-md" class="card-description">
+                        Resilient Java &amp; Spring Boot microservices, secure authentication flows, and well-documented
+                        API contracts built for scale.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span class="material-symbols-outlined icon-md" aria-hidden="true">database</span>
+                    </div>
+                    <h3 data-design-text-token="title-lg" class="card-title">
+                        Database &amp; Legacy Migration
+                    </h3>
+                    <p data-design-text-token="body-md" class="card-description">
+                        Schema optimization, zero-downtime PostgreSQL migrations, and incremental modernization of
+                        monolithic legacy systems.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Tech Stack Section -->
+        <section id="stack" class="section section-bordered">
+            <div class="section-header">
+                <span data-design-text-token="mono-sm" class="section-eyebrow">Core Technologies</span>
+                <h2 data-design-text-token="headline-lg" class="section-title">
+                    Tech Stack
+                </h2>
+            </div>
+
+            <div class="stack-grid">
+                <div class="stack-card">
+                    <h3 data-design-text-token="title-md" class="stack-title">Backend</h3>
+                    <div class="stack-tags">
+                        <span data-design-text-token="mono-sm" class="tag-neutral">Java</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">Spring Boot</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">NestJS</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">Node.js</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">REST APIs</span>
+                    </div>
+                </div>
+
+                <div class="stack-card">
+                    <h3 data-design-text-token="title-md" class="stack-title">Frontend</h3>
+                    <div class="stack-tags">
+                        <span data-design-text-token="mono-sm" class="tag-neutral">React</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">TypeScript</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">css</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">Html<br></span>
+                    </div>
+                </div>
+
+                <div class="stack-card">
+                    <h3 data-design-text-token="title-md" class="stack-title">Databases</h3>
+                    <div class="stack-tags">
+                        <span data-design-text-token="mono-sm" class="tag-neutral">PostgreSQL</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">MySQL</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">MongoDB</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">Modeling</span>
+                    </div>
+                </div>
+
+                <div class="stack-card">
+                    <h3 data-design-text-token="title-md" class="stack-title">Tools</h3>
+                    <div class="stack-tags">
+                        <span data-design-text-token="mono-sm" class="tag-neutral">Docker</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">Git</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">Postman</span>
+                        <span data-design-text-token="mono-sm" class="tag-neutral">Swagger<br></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Footer / Contact CTA -->
+        <section id="contact" class="contact-section">
+            <div class="contact-card">
+                <span data-design-text-token="mono-sm" class="section-eyebrow">Let's Build Together</span>
+                <h2 data-design-text-token="headline-lg" class="section-title contact-title">
+                    Ready to start your next web project?
+                </h2>
+                <p data-design-text-token="body-md" class="card-description contact-description">
+                    Available for freelance engagements, API architecture, and full-stack product delivery. Reach out
+                    directly on your preferred platform.
+                </p>
+
+                <div class="contact-actions">
+                    <a
+                            href="mailto:nahuellamorte@gmail.com?subject=Freelance%20Web%20Project%20Inquiry"
+                            class="btn btn-primary btn-contact-primary"
+                    >
+                        <span class="material-symbols-outlined icon-sm" aria-hidden="true">mail</span>
+                        <span>Email Me</span>
+                    </a>
+
+                    <a
+                            href="https://www.malt.com/profile/nahuellamorte"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-surface btn-contact-secondary"
+                    >
+                        <span class="material-symbols-outlined icon-sm" aria-hidden="true">work</span>
+                        <span>Malt</span>
+                    </a>
+
+                    <a
+                            href="https://linkedin.com/in/nahuel-lamorte"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-surface btn-contact-secondary"
+                    >
+                        <span class="material-symbols-outlined icon-sm" aria-hidden="true">badge</span>
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <a
+                            href="https://github.com/nahulamorte"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-surface btn-contact-secondary"
+                    >
+                        <span class="material-symbols-outlined icon-sm" aria-hidden="true">code</span>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+        <span data-design-text-token="label-md" class="footer-copy">
+          © 2026 Nahuel Lamorte · Full Stack Web Developer
+        </span>
+            <span data-design-text-token="mono-sm" class="footer-stack">
+          Java · Spring Boot · React · TypeScript · SQL
+        </span>
+        </div>
+    </footer>
+
+</div>
+
+
+</body>
+</html>
